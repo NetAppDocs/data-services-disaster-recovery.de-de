@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
 keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
-summary: NetApp Disaster Recovery ist ein Cloud-basierter Disaster-Recovery-Dienst, der Disaster-Recovery-Workflows automatisiert.  Sie können alle Disaster-Recovery-Jobs überwachen und ihren Fortschritt bestimmen. 
+summary: Die Überwachung von Jobs in NetApp Disaster Recovery ermöglicht die Anzeige ihres Verlaufs, die Prüfung von Benutzervorgängen und die Nachverfolgung potenziell problematischer oder mit Zeitüberschreitung abgebrochener Vorgänge. 
 ---
 = Überwachen Sie NetApp Disaster Recovery -Jobs
 :hardbreaks:
@@ -13,6 +13,13 @@ summary: NetApp Disaster Recovery ist ein Cloud-basierter Disaster-Recovery-Dien
 
 [role="lead"]
 Überwachung von NetApp Disaster Recovery Jobs ermöglicht die Einsicht in deren Verlauf, Status und Details. Das Nachverfolgen von Auftragsstatus und Fortschritt ermöglicht das Erkennen fehlgeschlagener oder blockierter Vorgänge, bevor diese die Wiederherstellungsbereitschaft beeinträchtigen.
+
+
+
+[[about-job-monitoring]]
+== Informationen zur Jobüberwachung
+
+Wenn Sie einen fehlgeschlagenen, abgebrochenen oder mit Zeitüberschreitung beendeten Erkennungs-, Resynchronisierungs-, Compliance-, Schutz-, Replikationsplan- oder Backup-Aufbewahrungsauftrag erneut ausführen, registriert Disaster Recovery die Wiederholung als neuen Auftrag und protokolliert den Benutzer, der sie initiiert hat, sodass nachvollziehbar ist, wer die jeweilige Aktion ausgeführt hat. Wiederholungen von Failback-, Failover- und Migrationsvorgängen werden unter dem ursprünglichen Auftrag aufgeführt, und der Benutzer, der die Wiederholung initiiert hat, wird nicht angezeigt.
 
 
 
@@ -39,16 +46,16 @@ TIP: Bei der Überprüfung der Auftragsdetails zeigt Disaster Recovery den Benut
 [[cancel-a-job]]
 == Abbrechen eines Auftrags
 
-Sie können einen laufenden oder in der Warteschlange befindlichen Auftrag abbrechen, wenn er festhängt oder um einen ausstehenden Vorgang zu priorisieren.
+Sie können einen laufenden oder in der Warteschlange befindlichen Auftrag abbrechen, wenn er sich aufhängt oder wenn Sie einen ausstehenden Vorgang priorisieren müssen.
 
 *Erforderliche NetApp Console-Rolle* Zur Ausführung dieser Aufgabe ist die Rolle des Super-Admins, Disaster recovery Admins, Disaster recovery Failover Admins oder Disaster recovery Application Admins erforderlich. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["Erfahren Sie mehr über Benutzerrollen und Berechtigungen in NetApp Disaster Recovery"^]. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Erfahren Sie mehr über die Zugriffsrollen der NetApp Console für alle Dienste"^].
 
 .Schritte
-. Wählen Sie in der linken Navigationsleiste der NetApp Console *Schutz* > *Notfallwiederherstellung*.
+. Wählen Sie in der linken Navigation der NetApp Console *Schutz* > *Notfallwiederherstellung*.
 . Wählen Sie im Menü *Jobüberwachung* aus.
 . Auf der Seite „Auftragsüberwachung“ ist die ID des Auftrags zu beachten, den Sie abbrechen möchten.
 +
 Der Auftrag muss sich im Status „In Bearbeitung“ oder „In der Warteschlange“ befinden.
 
-. Im Aktionsmenü die Option **Auftrag abbrechen** auswählen.
+. Im Aktionsmenü kann anschließend **Auftrag abbrechen** ausgewählt werden.
 
