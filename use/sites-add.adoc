@@ -15,7 +15,7 @@ summary: Bevor Sie einen Disaster-Recovery-Plan erstellen können, müssen Sie i
 Bevor Sie einen Notfallwiederherstellungsplan erstellen, fügen Sie die zu schützenden Standorte in NetApp Disaster Recovery hinzu. Ein Standort ist eine Sammlung von vCenter Servern oder Kubernetes-Clustern, entweder lokal oder in der Cloud. Sowohl der Produktionsstandort als auch der Notfallwiederherstellungsstandort sollten hinzugefügt werden, damit Disaster Recovery die für die Wiederherstellung verwendeten Ressourcen koordinieren kann.
 
 
-TIP: Stellen Sie sicher, dass sowohl die Quelle als auch das Ziel denselben NetApp Console-Agenten verwenden.
+TIP: Für NetApp Console muss sichergestellt sein, dass sowohl die Quelle als auch das Ziel denselben NetApp Console agent verwenden.
 
 *Erforderliche NetApp Console-Rolle* Für die Ausführung dieser Aufgabe ist die Rolle Super admin oder Disaster recovery admin erforderlich. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["Erfahren Sie mehr über Benutzerrollen und Berechtigungen in NetApp Disaster Recovery"^]. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["Erfahren Sie mehr über die Zugriffsrollen der NetApp Console für alle Dienste"^].
 
@@ -88,7 +88,7 @@ image::site-type-toggle.png[Screenshot der Umschaltung des Website-Typs]
 
 . Wählen Sie den Standort aus, dem Sie einen Kubernetes-Cluster hinzufügen möchten. Wählen Sie im Aktionsmenü des Standorts dann **Cluster hinzufügen**.
 . Auf der Seite „Sites“ wählen Sie im Aktionsmenü für eine Site die Option *Hinzufügen vCenter*.
-. Stellen Sie sicher, dass der *Standort* korrekt ist. Wählen Sie den *Konsolenagenten* aus dem Dropdown-Menü aus.
+. Der *Standort* muss korrekt sein. Für NetApp Console wird der *Console agent* im Dropdown-Menü ausgewählt.
 . Fügen Sie die *vCenter IP-Adresse*, die *Port*-Nummer, den *vCenter Benutzernamen* und das *vCenter Passwort* hinzu.
 +
 ** Wählen Sie für Google Cloud VMware Engine aus den Dropdown-Menüs *Projekt*, *Zone*, *Private cloud* und *Subnet* aus.

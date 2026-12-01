@@ -14,6 +14,9 @@ Ein NetApp Console-Agent ermöglicht es Ihnen, Ihre NetApp Console-Bereitstellun
 Für Disaster Recovery orchestrieren diese Aktionen VMware vCenter Cluster und ONTAP Speicherinstanzen mithilfe der nativen APIs der jeweiligen Dienste, um Schutz für produktive VMs bereitzustellen, die an einem lokalen Standort ausgeführt werden. Obwohl der Console Agent an jedem Ihrer Netzwerstandorte installiert werden kann, wird empfohlen, den Console Agent für Disaster Recovery am Disaster Recovery Standort zu installieren. Die Installation am Disaster Recovery Standort stellt sicher, dass im Falle eines Ausfalls des primären Standorts die NetApp Console UI die Verbindung zum Console Agent aufrechterhält und den Wiederherstellungsprozess innerhalb dieses Disaster Recovery Standorts orchestrieren kann.
 
 
+NOTE: Für NetApp Console local ist kein Console Agent erforderlich.
+
+
 
 [[installation]]
 == Installation

@@ -24,4 +24,4 @@ Weitere Informationen zur allgemeinen Proxy-Einrichtung in der NetApp Console fi
 
 Sie können die kostenlose Testversion jederzeit beenden oder warten, bis sie abläuft.
 
-Sehen https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["Kostenlose Testversion beenden"] .
+Weitere Informationen finden Sie unter https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["Kostenlose Testversion beenden"].

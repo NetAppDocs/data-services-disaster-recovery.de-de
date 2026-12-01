@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
-keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
+keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor 
 summary: Die Überwachung von Jobs in NetApp Disaster Recovery ermöglicht die Anzeige ihres Verlaufs, die Prüfung von Benutzervorgängen und die Nachverfolgung potenziell problematischer oder mit Zeitüberschreitung abgebrochener Vorgänge. 
 ---
 = Überwachen Sie NetApp Disaster Recovery -Jobs
@@ -19,7 +19,7 @@ summary: Die Überwachung von Jobs in NetApp Disaster Recovery ermöglicht die A
 [[about-job-monitoring]]
 == Informationen zur Jobüberwachung
 
-Wenn Sie einen fehlgeschlagenen, abgebrochenen oder mit Zeitüberschreitung beendeten Erkennungs-, Resynchronisierungs-, Compliance-, Schutz-, Replikationsplan- oder Backup-Aufbewahrungsauftrag erneut ausführen, registriert Disaster Recovery die Wiederholung als neuen Auftrag und protokolliert den Benutzer, der sie initiiert hat, sodass nachvollziehbar ist, wer die jeweilige Aktion ausgeführt hat. Wiederholungen von Failback-, Failover- und Migrationsvorgängen werden unter dem ursprünglichen Auftrag aufgeführt, und der Benutzer, der die Wiederholung initiiert hat, wird nicht angezeigt.
+Wenn Sie einen fehlgeschlagenen, abgebrochenen oder wegen Zeitüberschreitung beendeten Erkennungs-, Resynchronisierungs-, Compliance-, Schutz-, Replikationsplan- oder Backup-Auftrag erneut ausführen, registriert Disaster Recovery die erneute Ausführung als neuen Auftrag. Bei Anfragen, die nicht geschwärzt wurden, weist der Auftrag den Benutzer aus, der die erneute Ausführung initiiert hat, sodass Sie sehen können, wer die Aktion durchgeführt hat. Erneute Ausführungen von Failback-, Failover- und Migrationsvorgängen werden unter dem ursprünglichen Auftrag aufgeführt, und der Benutzer, der die erneute Ausführung initiiert hat, wird nicht aufgeführt.
 
 
 

@@ -1,0 +1,33 @@
+---
+sidebar: sidebar 
+permalink: reference/console-local-scale 
+keywords: disaster recovery, console local, netapp console local, on-premises, scale 
+summary: Erfahren Sie mehr über die Anforderungen für die Verwendung mehrerer Console-Agenten mit NetApp Disaster Recovery. 
+---
+= Informationen zur Recovery-Performance in NetApp Disaster Recovery für NetApp Console local
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+
+
+[[vmware-performance]]
+== VMware Performance
+
+| Skalierung | Kapazität laufender Aufträge pro Mandant | VMs pro Plan | - | - | - | | Klein | 20 | 100 | Mittel | 30 | 125 | Groß | 50 | 200
+
+
+
+[[kubernetes]]
+== Kubernetes
+
+| Skalierung | Kapazität des Mandanten für laufende Jobs | Apps pro Plan | - | - | - | | Klein | 20 | 6 | Mittel | 30 | 6 | Groß | 50 | 6
+
+
+
+[[other-notes]]
+== Weitere Anmerkungen
+
+Backup-Intervall: mindestens 30 Minuten. Compliance-Intervall: mindestens 30 Minuten. Discovery-Intervall: 30 Minuten sind akzeptabel. VMs pro Datenspeicher: 20 bis 30, bis zu 4 RGs im Fall von VmWare, 6 RGS/Apps im Fall von Kubernetes
