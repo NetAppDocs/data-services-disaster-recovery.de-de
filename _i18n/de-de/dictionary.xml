@@ -2886,4 +2886,5 @@
   <block id="3303dccb394959021ffcec8b49d1bf9a" category="list-text">Für die AppVault einen *Namen* eingeben.</block>
   <block id="94ec453f75ccc735a44d8738e14718e4" category="list-text">Für NetApp Console Deployments wird der *Console agent* ausgewählt, mit dem AppVault verbunden werden soll. Für NetApp Console local ist kein Console agent erforderlich.</block>
   <block id="f3d976799ce3c0991c9700c16f76085e" category="list-text">Bei Deployments von NetApp Console erfolgt die Auswahl des *Console Agent*, mit dem AppVault verbunden werden soll.</block>
+  <block id="5a333e095a922b58c4ae93e0731a100b" category="admonition">Bei VMware Workloads bleibt die Media Access Control (MAC)-Adresse der Quell-VM bei Failover und Failback erhalten.</block>
 </blocks>

@@ -109,6 +109,9 @@ Der Failover-Prozess umfasst die folgenden Operationen. Die Operationen, die sic
 
 
 
+NOTE: Bei VMware Workloads bleibt die Media Access Control (MAC)-Adresse der Quell-VM bei Failover und Failback erhalten.
+
+
 TIP: Bei VMware Workloads können Sie nach Beginn des Failovers die wiederhergestellten VMs im vCenter des Disaster-Recovery-Standorts sehen (VMs, Netzwerke und Datastores). Standardmäßig werden die VMs im Ordner Workload wiederhergestellt.
 
 [role="tabbed-block"]
